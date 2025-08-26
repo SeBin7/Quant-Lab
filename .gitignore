@@ -1,0 +1,12 @@
+# venv / cache
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# builds
+dist/
+build/
+*.egg-info/
